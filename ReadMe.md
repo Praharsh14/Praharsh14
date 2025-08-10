@@ -1,5 +1,14 @@
-# 💫 About Me:
-Hi, I’m Praharsh Shinde 👋<br>I’m an AWS, DevOps, and AI/ML enthusiast who loves working where cloud automation meets intelligent systems. My days often shift between optimizing Linux environments, writing shell scripts, and configuring cloud infrastructure — to training and fine-tuning AI models for real-world impact.<br><br>I’m passionate about building scalable, automated, and intelligent solutions, whether it’s deploying multi-region architectures on AWS, orchestrating containers with Kubernetes, or integrating AI into DevOps workflows. Lately, I’ve also been exploring the exciting world of Generative AI — blending creativity with code, experimenting with GenAI-powered development, and bringing a “vibe coding” approach to problem-solving.
+# Hi there, I’m Praharsh Shinde <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+
+I’m an **AWS, DevOps, and AI/ML enthusiast** who loves working where cloud automation meets intelligent systems. My days often shift between optimizing **Linux environments**, writing **shell scripts**, and configuring **cloud infrastructure** — to training and fine-tuning **AI models** for real-world impact.  
+
+I’m passionate about building **scalable, automated, and intelligent solutions**, whether it’s deploying multi-region architectures on **AWS**, orchestrating containers with **Kubernetes**, or integrating **AI into DevOps workflows**.  
+
+✨ **Lately, I’ve also been diving into Generative AI** — blending creativity with code, experimenting with **GenAI-powered development**, and bringing a “**vibe coding**” approach to problem-solving.  
+
+---
+💡 _Turning infrastructure into code, and code into intelligence._
+
 
 
 ## 🌐 Socials:
