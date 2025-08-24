@@ -1,5 +1,7 @@
 # Hi there, I’m Praharsh Shinde <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
+![](https://komarev.com/ghpvc/?username=Praharsh14&style=plastic&color=blue)
+
 I’m an **AWS, DevOps, and AI/ML enthusiast** who loves working where cloud automation meets intelligent systems. My days often shift between optimizing **Linux environments**, writing **shell scripts**, and configuring **cloud infrastructure** — to training and fine-tuning **AI models** for real-world impact.  
 
 I’m passionate about building **scalable, automated, and intelligent solutions**, whether it’s deploying multi-region architectures on **AWS**, orchestrating containers with **Kubernetes**, or integrating **AI into DevOps workflows**.  
